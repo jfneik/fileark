@@ -1,0 +1,26 @@
+server:
+  port: 8080
+  # 默认仅监听本地回环
+  address: 127.0.0.1
+
+spring:
+  application:
+    name: fileark
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+app:
+  db-path: ~/.fileark/fileark.db
+  quarantine-dir: ~/.fileark/quarantine
+  retention-days: 30
+  hash-concurrency: 64
+  auto-open-browser: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.fileark: INFO
